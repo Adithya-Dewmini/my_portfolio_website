@@ -1,0 +1,82 @@
+.blog-main {
+  min-height: 100vh;
+  color: white;
+  /*background: #0a0a0a; /* optional background */
+}
+
+/* Hero */
+.blog-hero {
+  padding: 5rem 1.5rem;
+  text-align: center;
+}
+
+.blog-hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.2;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .blog-hero h1 {
+    font-size: 3.75rem;
+  }
+}
+
+/* Blog Cards */
+.blog-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 1.5rem;
+}
+
+/* Call to Action */
+.blog-cta {
+  text-align: center;
+  padding: 5rem 1.5rem;
+}
+
+.blog-cta p {
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+  color: #d4d4d4;
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+.blog-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #3b82f6;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: black;
+}

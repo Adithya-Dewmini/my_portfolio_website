@@ -1,0 +1,114 @@
+/* Navbar wrapper */
+.navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: black;
+  color: white;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Inner container */
+.navbar-container {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 1.1rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;          /* ✅ fixes misalignment */
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: linear-gradient(to right, #a855f7, #ec4899);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+}
+.logo-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1;          /* keeps text vertically centered */
+}
+
+/* Navigation pill */
+.nav-pill {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 0.8rem 3rem;
+  border: 0.5px solid #85858ce1;
+  border-radius: 9999px;
+  background: rgb(0, 0, 0);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 10px rgba(47, 46, 46, 0.447);
+}
+.nav-pill a {
+  color: #e5e7eb;
+  transition: color 0.2s ease, transform 0.2s ease;
+  font-weight: 500;
+}
+.nav-pill a:hover {
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  padding: 0.5rem;
+  border-radius: 8px;
+  background: #1f1f23;
+  transition: background 0.2s ease;
+  cursor: pointer;
+}
+.theme-toggle:hover {
+  background: #2d2d32;
+}
+.icon {
+  width: 20px;
+  height: 20px;
+}
+.sun {
+  color: #facc15;
+}
+.moon {
+  color: #3b82f6;
+}
+
+/* CTA button */
+.cta-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 8px; /* ✅ sharper corners */
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #3e1bc8, #5199e0);
+  box-shadow: 0 4px 15px rgba(51, 115, 204, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+.cta-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(71, 173, 232, 0.6);
+}

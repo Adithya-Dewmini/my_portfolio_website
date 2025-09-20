@@ -1,0 +1,88 @@
+.footer {
+  background: #0b1120; /* same dark background as site */
+  color: #fff;
+  padding: 4rem 3rem;
+  margin-top: 3rem;
+  font-size: 1.1rem; /* bigger base font */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6rem; /* wider gap between columns */
+}
+
+.footer-brand {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-brand h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 1.6rem; /* bigger icons */
+}
+
+.footer-links {
+  display: flex;
+  gap: 6rem; /* more spacing between link groups */
+  flex-wrap: wrap;
+}
+
+.footer-links h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #aaa;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.7rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-links li:hover {
+  color: #38bdf8; /* cyan accent */
+}
+
+.footer-bottom {
+  border-top: 1px solid #0d3677;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 2rem; /* wider spacing */
+}
+
+.footer-legal span {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-legal span:hover {
+  color: #38bdf8;
+}

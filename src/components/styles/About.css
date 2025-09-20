@@ -1,0 +1,73 @@
+/* src/components/styles/About.css */
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 1rem;
+}
+
+.about-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  max-width: 900px;
+  width: 100%;
+  background: var(--background);
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.about-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #444;
+}
+
+.profile-pic {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-text {
+  flex: 2;
+}
+
+.about-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.about-desc {
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+.about-item {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.about-socials {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.about-socials a {
+  font-size: 1.5rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.about-socials a:hover {
+  color: #0070f3;
+}

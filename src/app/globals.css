@@ -1,26 +1,39 @@
 @import "tailwindcss";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* 🌙 Dark Mode (default) */
+html.dark,
+body.dark {
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #000000 40%,
+    #030c35d0 70%,
+    #03034efe 100%
+  );
+  color: #ffffff;
+}
+
+/* ☀️ Light Mode */
+html.light,
+body.light {
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #f2f2f2 40%,
+    #e5e5e5 70%,
+    #cccccc 100%
+  );
+  color: #000000;
 }
